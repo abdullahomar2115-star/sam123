@@ -1,0 +1,6 @@
+{
+  "name": "tic tac and toe",
+  "description": "An elegant, polished, single-view Tic Tac Toe game with pass-and-play and computer opponent modes, featuring smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
